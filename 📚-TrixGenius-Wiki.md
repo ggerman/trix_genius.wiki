@@ -1,7 +1,7 @@
 
 
 Welcome to the **TrixGenius** Wiki!  
-TrixGenius is a Ruby gem that supercharges the [Trix editor](https://github.com/basecamp/trix) with **AI-powered enhancements**, customizable Rails generators, and automation tools to improve your content editing workflow.
+TrixGenius is a Ruby gem that supercharges the [Trix editor](https://rubygems.org/gems/trix-genius) with **AI-powered enhancements**, customizable Rails generators, and automation tools to improve your content editing workflow.
 
 ---
 
@@ -35,7 +35,7 @@ Now with **AI-Powered Math Evaluation** inside the Trix Editor!
 
 ---
 
-## 🤝 Hire Me / Consulting
+## 🤝 Consulting
 
 If you're interested in:
 
